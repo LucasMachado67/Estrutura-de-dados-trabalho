@@ -1,0 +1,33 @@
+==========================================
+       RELATÓRIO DE ATENDIMENTOS BANCO    
+==========================================
+TOTAL DE ATENDIMENTOS EFETUADOS: 4
+  - Clientes Tipo NORMAL: 0
+  - Clientes Tipo PRIORITÁRIO: 4
+------------------------------------------
+MÉTRICAS DE DESEMPENHO (TEMPO DE ESPERA):
+  - Tempo Médio de Espera Total: 0,75 minutos
+  - Tempo Médio de Espera (NORMAL): 0,00 minutos
+  - Tempo Médio de Espera (PRIORITÁRIO): 0,75 minutos
+------------------------------------------
+DETALHAMENTO POR GUICHÊ:
+GUICHÊ PREFERENCIAL (ID 1): 1 atendimento(s)
+  [Normal: 0 | Prioritário: 1]
+GUICHÊ GERAL 1 (ID 2): 1 atendimento(s)
+  [Normal: 0 | Prioritário: 1]
+GUICHÊ GERAL 2 (ID 3): 2 atendimento(s)
+  [Normal: 0 | Prioritário: 2]
+==========================================
+RANKING DE ATENDIMENTOS (ORDENADO POR MAIOR TEMPO DE ESPERA):
+  1º - Cliente ID: 3 | Tipo: PRIORITARIO | Guichê: 3 | Espera: 0 min
+  2º - Cliente ID: 1 | Tipo: PRIORITARIO | Guichê: 1 | Espera: 0 min
+  3º - Cliente ID: 2 | Tipo: PRIORITARIO | Guichê: 2 | Espera: 0 min
+  4º - Cliente ID: 4 | Tipo: PRIORITARIO | Guichê: 3 | Espera: 3 min
+==========================================
+RANKING DE ATENDIMENTOS (ORDEM CRONOLOGICA):
+  1º - Cliente ID: 1 | Tipo: PRIORITARIO | Guichê: 1 | Atendido em: 08:03
+  2º - Cliente ID: 2 | Tipo: PRIORITARIO | Guichê: 2 | Atendido em: 08:06
+  3º - Cliente ID: 3 | Tipo: PRIORITARIO | Guichê: 3 | Atendido em: 08:09
+  4º - Cliente ID: 4 | Tipo: PRIORITARIO | Guichê: 3 | Atendido em: 08:15
+==========================================
+Gerado em: 2026-06-12T09:12:03.176062400
