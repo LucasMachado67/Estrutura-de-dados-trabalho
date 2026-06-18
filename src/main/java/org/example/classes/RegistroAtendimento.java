@@ -1,7 +1,7 @@
 package org.example.classes;
 
+import java.time.Duration;
 import java.time.LocalTime;
-import java.time.temporal.ChronoUnit;
 import java.util.concurrent.ThreadLocalRandom;
 
 public class RegistroAtendimento implements Comparable<RegistroAtendimento> {
@@ -22,7 +22,7 @@ public class RegistroAtendimento implements Comparable<RegistroAtendimento> {
 
     public long getTempoEspera() {
         if (horaEntrada != null && horaInicioAtendimento != null) {
-            return ChronoUnit.MINUTES.between(horaEntrada, horaInicioAtendimento);
+            return Duration.between(horaEntrada, horaInicioAtendimento).toMinutes();
         }
         return 0;
     }
